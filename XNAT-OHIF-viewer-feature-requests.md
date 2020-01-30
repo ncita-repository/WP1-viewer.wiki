@@ -6,4 +6,5 @@
 * Issue: 504 timeouts can happen uploading 60MB+ RTSTRUCTs
 * Issue: Importing contours can block the viewer being responsive during long imports. Needs meaningful progress indicator.
 * Issue: Complex contour sets have awful performance in viewer
+* Viewer JSON generation should update ROI spatial data cache
 
