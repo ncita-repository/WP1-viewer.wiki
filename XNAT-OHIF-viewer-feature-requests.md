@@ -1,6 +1,7 @@
 # XNAT OHIF viewer feature requests/issues
 
 * Viewer should remember if contours/segments have been imported onto a scan.
+* Facility to go to a slice where a particular contour is visible. Sometimes, it's a real pain to find a small contour if it's just one on a large, 3-D scan.
 * The user should be able to do a show/hide for individual contours within an RT-STRUCT not just a show/hide at the RT-STRUCT file level (which represents an ensemble of contours).
 * Smart brushes should make a come back.
 * Issue: 504 timeouts can happen uploading 60MB+ RTSTRUCTs
