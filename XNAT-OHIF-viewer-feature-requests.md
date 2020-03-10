@@ -10,7 +10,7 @@
 * Viewer JSON generation should update ROI spatial data cache
 * Add Volume and HU (Mean and StdDeviation) for the whole volume, i.e. all the contours drawn for a given ROI. Show this in the Stats text near the ROI surface in each slice, and if possible in the right hand side panel showing the ROI collection information (with number of contours, etc.)
 * Edge detection to help drawing ROIs based on changes in HU 
-* Add a Ctrl+Z option, i.e. undo last action
+* Add a Ctrl+Z option, i.e. undo last action (+1 from WashU)
 * Incorporate the bidirectional tool from the OHIF core distribution. 
-
+* Support iPads of all sizes/models (viewer currently goes off the bottom of the screen on all but 12" models)
 
