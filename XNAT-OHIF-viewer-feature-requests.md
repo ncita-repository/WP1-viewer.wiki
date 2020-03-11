@@ -13,4 +13,5 @@
 * Add a Ctrl+Z option, i.e. undo last action (+1 from WashU)
 * Incorporate the bidirectional tool from the OHIF core distribution. 
 * Support iPads of all sizes/models (viewer currently goes off the bottom of the screen on all but 12" models)
+* Improvement: Allow UI elements (tools, sidebars, etc.) to be selectively rendered on-the-fly by passing query string parameters (or values in the URL hash) in the URL used to open the viewer
 
